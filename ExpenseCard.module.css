@@ -1,0 +1,90 @@
+.expenseCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 16px;
+  margin-bottom: 10px;
+  background: white;
+  border: 1px solid #e9e8f2;
+  border-radius: 10px;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.expenseCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(45, 39, 100, 0.08);
+}
+
+.info {
+  min-width: 0;
+}
+
+.info h3 {
+  margin: 0 0 7px;
+  font-size: 15px;
+}
+
+.info p {
+  margin: 0 0 5px;
+  color: #77758b;
+  font-size: 12px;
+}
+
+.info small {
+  color: #9290a2;
+  overflow-wrap: anywhere;
+}
+
+.rightSide {
+  flex-shrink: 0;
+  text-align: right;
+}
+
+.rightSide strong {
+  color: #5145cd;
+}
+
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+  margin-top: 9px;
+}
+
+.buttons button {
+  padding: 7px 10px;
+  border: none;
+  border-radius: 5px;
+  color: #5145cd;
+  background: #efeeff;
+  font-size: 12px;
+}
+
+.buttons button:hover {
+  background: #dfddff;
+}
+
+.buttons .deleteButton {
+  color: #d34848;
+  background: #fff0f0;
+}
+
+@media (max-width: 480px) {
+  .expenseCard {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .rightSide {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+  }
+
+  .buttons {
+    margin-top: 0;
+  }
+}

@@ -1,0 +1,25 @@
+.searchArea {
+  display: flex;
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.searchArea input,
+.searchArea select {
+  padding: 11px;
+  border: 1px solid #deddea;
+  border-radius: 7px;
+  background: white;
+  outline: none;
+}
+
+.searchArea input {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 520px) {
+  .searchArea {
+    flex-direction: column;
+  }
+}

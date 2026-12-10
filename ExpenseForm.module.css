@@ -1,0 +1,68 @@
+.formBox {
+  background: white;
+  padding: 22px;
+  border: 1px solid #e9e8f2;
+  border-radius: 12px;
+}
+
+.formBox h2 {
+  margin: 0 0 18px;
+  font-size: 20px;
+}
+
+.formBox form {
+  display: flex;
+  flex-direction: column;
+}
+
+.formBox label {
+  margin: 12px 0 6px;
+  color: #55536b;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.formBox input,
+.formBox select,
+.formBox textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #deddea;
+  border-radius: 7px;
+  outline: none;
+  background: white;
+}
+
+.formBox input:focus,
+.formBox select:focus,
+.formBox textarea:focus {
+  border-color: #7166df;
+}
+
+.formBox textarea {
+  resize: vertical;
+}
+
+.saveButton,
+.cancelButton {
+  padding: 12px;
+  margin-top: 16px;
+  border: none;
+  border-radius: 7px;
+  font-weight: bold;
+}
+
+.saveButton {
+  color: white;
+  background: #6256d8;
+}
+
+.saveButton:hover {
+  background: #4d42bd;
+}
+
+.cancelButton {
+  margin-top: 8px;
+  color: #5145cd;
+  background: #efeeff;
+}

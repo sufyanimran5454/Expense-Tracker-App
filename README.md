@@ -1,107 +1,52 @@
-# Expense Tracker 💰
+# My Expense Tracker
 
-A simple and beginner-friendly Expense Tracker built using **React.js and Vite**. This project helps users manage their daily expenses easily.
+A simple beginner-friendly Expense Tracker made with React and Vite.
 
-## 🚀 Features
-
-- Add new expenses
-- Edit existing expenses
-- Delete expenses
+## Features
+- Add a new expense
+- Edit an expense
+- Delete an expense
 - Search expenses by title
 - Filter expenses by category
-- View total expenses
-- View number of expenses
-- Save expenses using Local Storage
+- View total expenses and number of expenses
+- Save expenses in browser Local Storage
 - Responsive design for mobile and desktop
 
-## 🛠️ Technologies Used
-
-- React.js
+## Technologies
+- React
 - Vite
-- JavaScript
 - CSS Modules
-- HTML5
-- CSS3
-- Browser Local Storage
+- Local Storage
 
-## 📁 Project Structure
+## How to run
 
-```text
-expense-tracker/
-│
-├── public/
-├── src/
-│   ├── components/
-│   │   ├── Header/
-│   │   ├── Summary/
-│   │   ├── ExpenseForm/
-│   │   ├── SearchBar/
-│   │   └── ExpenseCard/
-│   │
-│   ├── pages/
-│   │   └── Home/
-│   │
-│   ├── App.jsx
-│   ├── index.css
-│   └── main.jsx
-│
-├── index.html
-├── package.json
-└── README.md
-```
-
-## 💻 Installation
-
-Follow these steps to run the project on your computer.
-
-**1. Clone the repository**
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
-```
-
-**2. Open the project folder**
-
-```bash
-cd expense-tracker
-```
-
-**3. Install dependencies**
+1. Install Node.js.
+2. Open this project folder in VS Code.
+3. Open the terminal.
+4. Run these commands:
 
 ```bash
 npm install
-```
-
-**4. Start the development server**
-
-```bash
 npm run dev
 ```
 
-**5. Open the local URL**
+5. Open the local link shown in your terminal. Usually it is `http://localhost:5173`.
 
-Visit the URL shown in your terminal, usually:
+## Folder Structure
 
 ```text
-http://localhost:5173
+src/
+├── components/
+│   ├── Header/
+│   ├── ExpenseForm/
+│   ├── ExpenseCard/
+│   ├── SearchBar/
+│   └── Summary/
+├── pages/
+│   └── Home/
+├── App.jsx
+├── main.jsx
+└── index.css
 ```
 
-## 🌐 Live Demo
-
-Add your Vercel deployment link here:
-
-`YOUR_VERCEL_DEPLOYMENT_LINK`
-
-## 📦 Build for Production
-
-```bash
-npm run build
-```
-
-## 👨‍💻 Author
-
-Created as a beginner-friendly React.js project for learning frontend development.
-
-## 📄 License
-
-This project is created for educational purposes.
+Expenses are saved in your browser using Local Storage. They are not uploaded to an online server.
